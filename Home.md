@@ -20,6 +20,7 @@ La sencillez, solidez.
 * Una clave secreta y aleatoria se genera en el lado del servidor para cada sesión esta se puede utilizar para firmar los formularios (HMAC).
 * Utilización de Tokens para prevenir ataques XSRF.
 * Protección contra ataques a fuerza bruta con la gestión de prohibiciones.
+
 ### Notas:
 *Es aconsejable remplazar el uso de  globals con las variables de la clase iSesión
 
