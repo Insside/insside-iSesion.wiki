@@ -22,6 +22,6 @@ La sencillez, solidez.
 * Protección contra ataques a fuerza bruta con la gestión de prohibiciones.
 
 ### Notas:
-*Es aconsejable remplazar el uso de  globals con las variables de la clase iSesión
+* Es aconsejable remplazar el uso de  globals con las variables de la clase iSesión
 
 
