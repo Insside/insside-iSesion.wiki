@@ -15,12 +15,12 @@ ya que benefician a la comunidad en su conjunto, para el crecimiento de la plata
 La sencillez, solidez.
 ## Características:
 * Todo se almacena en el servidor no confiamos en los datos del lado del cliente, (ni siquiera la fecha de caducidad de la cookie de sesión).
-   *Las direcciones IP se comprueban en cada acceso para evitar el secuestro de las cookies de sesión como habitualmente hacen programas tipo Firesheep.
-   *La Sesión expira ante la inactividad y fecha de caducidad es prolongada con la interacción del usuario.
-   *Una clave secreta y aleatoria se genera en el lado del servidor para cada sesión esta se puede utilizar para firmar los formularios (HMAC).
-   *Utilización de Tokens para prevenir ataques XSRF.
-   *Protección contra ataques a fuerza bruta con la gestión de prohibiciones.
+* Las direcciones IP se comprueban en cada acceso para evitar el secuestro de las cookies de sesión como habitualmente hacen programas tipo Firesheep.
+* La Sesión expira ante la inactividad y fecha de caducidad es prolongada con la interacción del usuario.
+* Una clave secreta y aleatoria se genera en el lado del servidor para cada sesión esta se puede utilizar para firmar los formularios (HMAC).
+* Utilización de Tokens para prevenir ataques XSRF.
+* Protección contra ataques a fuerza bruta con la gestión de prohibiciones.
 ### Notas:
-   *Es aconsejable remplazar el uso de  globals con las variables de la clase iSesión
+*Es aconsejable remplazar el uso de  globals con las variables de la clase iSesión
 
 
