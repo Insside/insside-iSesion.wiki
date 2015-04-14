@@ -11,9 +11,9 @@ el grado de dificultad y la prudencia en la realización de los diversos proceso
 aceptan los comentarios, sugerencias, críticas, y ejemplos de código de lectores como usted, 
 ya que benefician a la comunidad en su conjunto, para el crecimiento de la plataforma Insside®. 
 
-## Objetivos: 
+### Objetivos: 
 La sencillez, solidez.
-## Características:
+### Características:
 * Todo se almacena en el servidor no confiamos en los datos del lado del cliente, (ni siquiera la fecha de caducidad de la cookie de sesión).
 * Las direcciones IP se comprueban en cada acceso para evitar el secuestro de las cookies de sesión como habitualmente hacen programas tipo Firesheep.
 * La Sesión expira ante la inactividad y fecha de caducidad es prolongada con la interacción del usuario.
